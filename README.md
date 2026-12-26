@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/KOMALKUMBAR/Portfolio/blob/main/komal-profile.jpg?raw=true" width="100" alt="Komal Kumbhar" />
+  <img src="https://komalkumbar.github.io/Portfolio/komal-profile.jpg" width="100" alt="Komal Kumbhar" />
   <h1>Komal Kumbhar</h1>
   <h3>Software Developer · Android · Java/Spring · React Native</h3>
   <p><strong>3+ years of experience</strong> &nbsp; | &nbsp; Pune, India</p>
