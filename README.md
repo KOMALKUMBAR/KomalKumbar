@@ -1,84 +1,72 @@
-[![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)](https://github.com/komalkumbar)
+<div align="center">
+  <img src="https://github.com/KOMALKUMBAR/Portfolio/blob/main/komal-profile.jpg?raw=true" width="100" alt="Komal Kumbhar" />
+  <h1>Komal Kumbhar</h1>
+  <h3>Software Developer · Android · Java/Spring · React Native</h3>
+  <p><strong>3+ years of experience</strong> &nbsp; | &nbsp; Pune, India</p>
+  <p>
+    <a href="https://komalkumbar.github.io/Portfolio/"><img alt="Live Portfolio" src="https://img.shields.io/badge/Live%20Portfolio-171B25?style=for-the-badge&logo=github&logoColor=A9F77B" /></a>
+    <a href="https://www.linkedin.com/in/komal-kumbar5630/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:komalkumbar5630@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-171B25?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  </p>
+</div>
 
-<h1 align="center">Hi 👋, I'm Komal Kumbar</h1>
-<h3 align="center">Android Developer | Kotlin | MVVM | Firebase | API Integration</h3>
+## About me
 
-<img align="right" alt="Android Developer" width="380" 
-src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+Software Developer with 3+ years of experience building CRM, IoT, enterprise and B2B mobile applications. I enjoy connecting polished user interfaces with reliable data flows, scalable APIs and maintainable architecture.
 
-- 🔭 I’m currently working as **Android Developer at Infusys Pvt Ltd**
-- 🌱 I’m currently learning **Clean Architecture & Advanced Compose**
-- 👨‍💻 All of my projects are available at **[My Portfolio](https://komal-kumbar-9fhyw0o.gamma.site/)**
-- 💬 Ask me about **Kotlin, MVVM, Retrofit, Room, Firebase, API Integration**
-- 📫 Reach me at **komalkumbar5630@gmail.com**
-- ⚡ Fun fact: **I write better code when coffee is nearby ☕**
+- Currently developing Android applications at Infusys.
+- Skills across native Android, Java/Spring backend development, and React Native.
+- Focused on clean architecture, performance optimization, API integration and reliable user experiences.
+- Collaborative development using Git, GitHub, Jira and agile workflows.
+- Continuously learning advanced Jetpack Compose and software architecture.
 
----
+## Technology stack
 
-## 🚀 **Skills & Expertise**
-### **Languages**
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-F89820?style=for-the-badge&logo=java&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-EA8B24?style=flat-square)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
-### **Android Development**
-![MVVM](https://img.shields.io/badge/MVVM-3DDC84?style=for-the-badge)
-![Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Room](https://img.shields.io/badge/Room-1976D2?style=for-the-badge)
-![Retrofit](https://img.shields.io/badge/Retrofit-009688?style=for-the-badge)
-![Coroutines](https://img.shields.io/badge/Coroutines-6C63FF?style=for-the-badge)
-![Material Design](https://img.shields.io/badge/Material%20Design-6200EA?style=for-the-badge)
+| Area | Skills |
+| --- | --- |
+| Native Android | Kotlin, Java, Jetpack Compose, XML, Material Design, WorkManager |
+| Backend | Java, Spring, REST APIs, JSON, repository pattern |
+| Cross-platform | React Native, JavaScript, reusable UI components |
+| Architecture | MVVM, Clean Architecture, ViewModel, Coroutines |
+| Data and integrations | Retrofit, OkHttp, Room, SQLite, Firebase, Google Maps, Razorpay |
+| Engineering tools | Android Studio, Git, GitHub, Jira, Postman, Figma, CI/CD |
 
-### **Databases & Backend**
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![RoomDB](https://img.shields.io/badge/Room%20Database-4479A1?style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+## Featured projects
 
-### **Tools**
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-0ACF83?style=for-the-badge&logo=figma&logoColor=white)
+| Project | Key contributions |
+| --- | --- |
+| **Upzyne CRM** · Lead Developer | Lead management, sales pipeline, client communication, role-based authentication, dashboard analytics, Google Maps, FCM and Razorpay payments. |
+| **Pacific Connect** | B2B marketplace recruiter workflows, job posting, application tracking, interviews, subscription automation and notifications. |
+| **Petrol Pump Management System** | Fuel inventory, shift scheduling, transaction reports, secure offline syncing and role-based access. |
 
----
+Read the full project details and explore the interactive technology demonstrations on my **[live portfolio](https://komalkumbar.github.io/Portfolio/)**.
 
-## 📱 **Top Projects**
+## Education and certifications
 
-### 🔹 **Upzyne CRM (Lead Developer)**
-- Lead Management, Pipeline, Visit Tracking  
-- Google Maps Integration  
-- Razorpay Subscription Payments  
-- Firebase Cloud Messaging  
-**Tech:** Kotlin, MVVM, Retrofit, Room, Maps, Firebase
+- MCA — D.Y. Patil College, Pune (pursuing, as noted on my résumé)
+- BCA — KLE's G.I. Bagewadi College, Nipani
+- Android Development with Kotlin — Infosys Springboard
+- Core Java — Udemy
 
----
+## GitHub activity
 
-### 🔹 **Pacific Connect – B2B Marketplace App**
-- Recruiter Module, Job Posting, Applications  
-- WorkManager automation  
-- Push notifications  
-**Tech:** Kotlin, MVVM, Retrofit, Firebase, Razorpay
-
----
-
-### 🔹 **Petrol Pump Management System**
-- Digital fuel inventory & shift scheduling  
-- Offline data sync + Role-based authentication  
-- Optimized reports with SQLite  
-**Tech:** Kotlin, SQLite, Room, Coroutines
-
----
-
-## 📈 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=komalkumbar&show_icons=true&theme=tokyonight" alt="stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=komalkumbar&theme=tokyonight" alt="streak"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=komalkumbar&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=komalkumbar&theme=tokyonight" alt="GitHub streak" />
 </p>
 
----
+## Connect with me
 
-## 🌐 Connect With Me
-<p align="left">
-<a href="https://www.linkedin.com/in/komal-kumbar-81a596213" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-</p>
+- [Portfolio](https://komalkumbar.github.io/Portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/komal-kumbar5630/)
+- [Email](mailto:komalkumbar5630@gmail.com)
+
+*I write better code when coffee is nearby.* ☕
